@@ -1,9 +1,64 @@
 @import 'tailwindcss';
 
+@font-face {
+  font-family: 'Cormorant Garamond:Medium';
+  src: url('https://static.figma.com/font/CormorantGaramond_wght__1') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond:SemiBold';
+  src: url('https://static.figma.com/font/CormorantGaramond_wght__1') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope:Medium';
+  src: url('https://static.figma.com/font/Manrope_wght__1') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope:Regular';
+  src: url('https://static.figma.com/font/Manrope_wght__1') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-body: 'Manrope:Regular', sans-serif;
+  --font-ui: 'Manrope:Medium', sans-serif;
+  --font-display: 'Cormorant Garamond:Medium', Georgia, serif;
+  --font-display-strong: 'Cormorant Garamond:SemiBold', Georgia, serif;
+  --color-ink: #292a25;
+  --color-muted: #55564e;
+  --color-paper: #f4f0e8;
+  --color-cream: #fefcf8;
+  --color-stone: #ded5c8;
+  --color-line: #d0c5b3;
+  --color-olive: #5d6252;
+}
+
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper font-body text-ink;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
   }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
