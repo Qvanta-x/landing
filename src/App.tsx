@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 
-const assets = '/sorel/'
+const assets = `${import.meta.env.BASE_URL}sorel/`
 const products = [
   { name: 'Очищающий гель', description: 'Мягкое очищение без стянутости, 150 мл', price: 890, image: '7a16b9805230d4b3.png', alt: 'Очищающий гель SOREL во флаконе с дозатором', use: 'Нанесите на влажную кожу, мягко помассируйте и смойте водой.' },
   { name: 'Увлажняющая сыворотка', description: 'Гиалуроновая кислота и пантенол, 30 мл', price: 1490, image: '2acbbbb9409e2a44.png', alt: 'Увлажняющая сыворотка SOREL во флаконе с пипеткой', use: 'Нанесите несколько капель на чистую кожу перед кремом.' },
